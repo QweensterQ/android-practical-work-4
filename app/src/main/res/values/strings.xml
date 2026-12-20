@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PracticalWork4</string>
+
+    <!-- Подсказки для полей ввода -->
+    <string name="hint_name">Введите ваше имя</string>
+    <string name="hint_mood">Настроение: хорошо / нормально / плохо</string>
+
+    <!-- Озвучка изображений для слабовидящих (шаг 39 методички) -->
+    <string name="button_description">Кнопка приветствия</string>
+    <string name="mood_image_description">Изображение настроения</string>
+
+    <!-- Текст, который используется в превью (шаг 40 методички) -->
+    <string name="your_name">Ваше имя</string>
+
+    <!-- Приветствия (шаги 42 и 47 методички) -->
+    <string name="hello_friend">Hello, friend!</string>
+    <string name="hello_name">Hello, %1$s!</string>
+
+    <string name="mood_good_description">Хорошее настроение</string>
+    <string name="mood_bad_description">Плохое настроение</string>
+</resources>
